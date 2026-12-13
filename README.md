@@ -362,9 +362,9 @@ Currently building end-to-end Data Warehouse, Analytics, and Business Intelligen
 
 ## 🤝 Connect With Me
 
-logoColor=white](https://www.linkedin.com/in/abel-chimbua-wanda-473922194/)
+https://www.linkedin.com/in/abel-chimbua-wanda-473922194/
 
-https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white](https://github.com/AbelCWanda)
+https://github.com/AbelCWanda
 
 
 ---
