@@ -120,11 +120,11 @@ https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio
 
 ### 🎨 Draw.io
 
-https://www.drawio.com
+[https://www.drawio.com](https://app.diagrams.net/#G1fdCUBn2C6lQusC2bBWvlnj2KhcoDGKB0#%7B%22pageId%22%3A%22MIp3A1sMSinTxwcJSOSY%22%7D)
 
 ### 🌐 GitHub
 
-https://github.com
+[https://github.com](https://github.com/AbelCWanda/Data-Warehouse-Project-SalesHP)
 
 ### 📝 Notion
 
