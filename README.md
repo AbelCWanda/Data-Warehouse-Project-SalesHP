@@ -128,11 +128,9 @@ https://github.com
 
 ### 📝 Notion
 
-https://www.notion.com
+[https://www.notion.com](https://app.notion.com/p/Data-Warehouse-Sales-4340a9beb6408062b41cdc3d0918380d?source=copy_link)
 
-### 🚀 Project Roadmap
 
-https://thankful-pangolin-2ca.notion.site/SQL-Data-Warehouse-Project-16ed041640ef80489667cfe2f380b269?pvs=4
 
 ### 🎥 Learning Resource
 
