@@ -40,6 +40,10 @@ Stores raw data exactly as received from source systems.
 - ERP System
 - CSV Files
 
+<p align="center">
+    <img src="docs/dataflowbronzelayer.drawio.png" alt="Data Flow Bronze Layer" width="900">
+</p>
+
 ### 🥈 Silver Layer
 
 Responsible for:
