@@ -17,8 +17,6 @@ The objective is to transform raw ERP and CRM data into business-ready informati
 - 🔄 ETL Development
 - 🏗️ Data Warehouse Architecture
 - ⭐ Dimensional Modeling
-- 📊 Data Analytics
-- 📈 Business Intelligence
 - 📑 Data Documentation
 
 ---
@@ -38,7 +36,7 @@ Stores raw data exactly as received from source systems.
 **Sources:**
 - CRM System
 - ERP System
-- CSV Files
+
 
 
 ### 🥈 Silver Layer
@@ -198,8 +196,6 @@ The Gold Layer follows a dimensional model using a **Star Schema** design.
 
 - DimCustomer
 - DimProduct
-- DimDate
-- DimLocation
 
 Benefits:
 
@@ -218,17 +214,17 @@ data-warehouse-project/
 ├── datasets/
 │
 ├── docs/
-│   ├── etl.drawio
-│   ├── data_architecture.drawio
-│   ├── data_catalog.md
-│   ├── data_flow.drawio
-│   ├── data_models.drawio
+│   ├── dataArchitecture.drawio
+│   ├── dataCatalog.md
+│   ├── dataFlow.drawio
+│   ├── dataModels.drawio
+│   ├── dataMart.drawio
 │   └── naming_conventions.md
 │
 ├── scripts/
-│   ├── bronze/
-│   ├── silver/
-│   └── gold/
+│   ├── bronze/ 
+│   ├── gold/ 
+│   └── silver/
 │
 ├── tests/
 │
@@ -344,7 +340,7 @@ Currently building end-to-end Data Warehouse, Analytics, and Business Intelligen
 - 🐍 Python
 - 🛢️ SQL
 - 🏛️ Data Warehousing
-- 📂 Database Design
+- 📂 Data Architecture and Database Design
 ---
 
 ## 🤝 Connect With Me
