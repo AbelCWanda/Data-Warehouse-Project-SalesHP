@@ -28,7 +28,7 @@ The objective is to transform raw ERP and CRM data into business-ready informati
 This project follows the **Medallion Architecture** approach with **Bronze**, **Silver**, and **Gold** layers.
 
 <p align="center">
-    <img src="docs/HighLevelArchitectureDWH_SalesProject.drawio.png" alt="Data Architecture" width="900">
+    <img src="docs/dataArchitecture.png" alt="Data Architecture" width="900">
 </p>
 
 ### 🥉 Bronze Layer
