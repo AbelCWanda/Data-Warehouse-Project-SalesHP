@@ -40,9 +40,6 @@ Stores raw data exactly as received from source systems.
 - ERP System
 - CSV Files
 
-<p align="center">
-    <img src="docs/dataflowbronzelayer.drawio.png" alt="Data Flow Bronze Layer" width="900">
-</p>
 
 ### 🥈 Silver Layer
 
@@ -134,20 +131,6 @@ https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio
 
 [https://www.notion.com](https://app.notion.com/p/Data-Warehouse-Sales-4340a9beb6408062b41cdc3d0918380d?source=copy_link)
 
-
-
-### 🎥 Learning Resource
-
-> This project was built by following and extending concepts presented in the YouTube series:
->
-> **SQL Data Warehouse from Scratch | Full Hands-On Data Engineering Project**
->
-> 👨‍🏫 Author: **Data With Baraa**
->
-> 🔗 Watch the playlist:
-> https://www.youtube.com/watch?v=9GVqKuTVANE&list=PLNcg_FV9n7qaUWeyUkPfiVtMbKlrfMqA8&index=1
->
-> The project implementation has been adapted, documented, and enhanced as part of my personal Data Engineering portfolio.
 
 ---
 
